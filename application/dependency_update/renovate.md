@@ -341,5 +341,28 @@ RENOVATE_CONFIG_FILE=renovate.json LOG_LEVEL=debug npx renovate --use-base-branc
 ```
 
 
+Example
+
+```json
+    {
+      "customType": "regex",
+      "description": "version with digest",
+      "fileMatch": ["(^|/)Dockerfile$"],
+      "matchStrings": [
+        "#\\s*renovate:\\s*datasource=(?<datasource>[a-zA-Z0-9-._]+)\\s+depName=(?<depName>[^\\s]+)(?:\\s+extractVersion=(?<extractVersion>[^\\s]+))?\\s+currentValue=(?<currentValue>v[0-9]+\\.[0-9]+\\.[0-9]+)\\s+(ARG|ENV)\\s+\\w+_(amd64|arm64)=(?<currentDigest>[a-f0-9]{64})\\s"
+      ],
+      "versioningTemplate": "semver"
+    }
+```
+
+
+```
+# renovate: datasource=github-releases depName=aquaproj/aqua extractVersion=^v(?<version>.*)$
+ARG AQUA_VERSION=v2.56.7
+# renovate: datasource=github-release-attachments depName=aquaproj/aqua extractVersion=^(?<version>v.*)$ currentValue=v2.56.7
+ARG AQUA_DIGEST_amd64=28c66335265451ac0d34a364e57836e6d73ef55cbb9698265ce3ee2b97f1c7c0
+```
+
 ## Reference
+- https://www.jvt.me/posts/2026/03/08/renovate-test-config/#:~:text=Running%20Renovate%20+%20analysing%20the%20debug%20logs,-Once%20this%20is&text=For%20most%20use-cases%2C%20I,packageFiles%20with%20updates%20log%20line.
 
