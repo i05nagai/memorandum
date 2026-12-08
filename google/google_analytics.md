@@ -198,6 +198,11 @@ https://gaconnector.com/blog/7-examples-of-using-utm-parameters-effectively/
         - i.e. thanksgiving sale, 2 for 1 deal, etc.
 
 
+## Google Signal
+https://www.reddit.com/r/GoogleAnalytics/comments/1658r0r/pros_and_cons_with_google_signals_function_in_ga4/
+
+- Google Signal does not notify end-user data collection. It is responsible for website owner to show concent of data collection. This is important especially for EU due to GDPR.
+- If traffic is too low (lower than 100ish), user attribute may not be accruate enough. 
 
 ## Reference
 * [How a web session is defined in Analytics - Analytics Help](https://support.google.com/analytics/answer/2731565?hl=en)

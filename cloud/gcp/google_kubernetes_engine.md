@@ -420,6 +420,10 @@ docker image
 
 * node pools equipped with NVIDIA Tesla® V100, P100, and K80 GPUs
 
+## Autopilot
+https://cloud.google.com/blog/products/containers-kubernetes/faster-gke-node-pool-auto-creation
+
+
 ## Reference
 * https://github.com/GoogleCloudPlatform/kubernetes-engine-samples
 * [GKEのRegional Clusters(Beta)を試してみた - nFact](http://nokok.hatenablog.com/entry/2017/12/20/000043)
