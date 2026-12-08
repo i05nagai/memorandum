@@ -556,6 +556,12 @@ go help environment
     - To change the default setting, run `go env -w <NAME>=<VALUE>`.
     - Defaults changed using `go env -w` are recorded in a Go environment configuration file stored in the per-user configuration directory, as reported by os.UserConfigDir.
     - The location of the configuration file can be changed by setting the environment variable `GOENV`, and `go env GOENV` prints the effective location, but `go env -w` cannot change the default location.
+* GOROOT
+    * GOROOT is an environment variable that defines the location of your Go SDK.
+    * It means you can find the compiler, go tools or, standard libraries in this directory.
+* GOTMPDIR
+    * https://go.dev/doc/go1.10#goroot
+* GOCACHE
 
 
 ## Generics
