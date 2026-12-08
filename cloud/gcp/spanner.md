@@ -181,6 +181,10 @@ https://cloud.google.com/spanner/docs/query-execution-operators
 - Query graphs and tables together
 
 
+## Monotonic primary key secondary key
+https://cloud.google.com/blog/topics/developers-practitioners/replicating-cloud-spanner-bigquery-scale
+
+
 ## Reference
 - https://cloud.google.com/spanner/docs/getting-started/set-up
 - https://www.cs.cmu.edu/~15721-f24/slides/18-Spanner.pdf

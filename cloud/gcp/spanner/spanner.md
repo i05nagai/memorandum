@@ -17,6 +17,11 @@ title: spanner
 - Read-write transactions with repeatable read isolation
 
 
+## Mutations
+https://cloud.google.com/blog/products/databases/cloud-spanner-doubles-the-number-of-updates-per-transaction
+
+- Number of mutations are number of cells modified within given transatction.
+
 
 
 ### read-only transactino
